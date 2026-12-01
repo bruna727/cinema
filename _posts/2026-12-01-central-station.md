@@ -1,6 +1,7 @@
 ---
 title: Central Station
 date: 2026-12-01
+category: Film Review
 main_review: true
 image: /cinema/assets/uploads/AAAABWs6-ndJD9FgFDG14_B0uygxkpvxz4NPO05-WPiMM1fL_P4oUOVYzY9Aj5BsiDOjqDh0KR7MDtXukqHVnBxFnD_3fkrajTbAhguZ.jpg
 description: >-
