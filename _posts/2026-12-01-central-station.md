@@ -2,6 +2,8 @@
 title: Central Station
 date: 2026-12-01
 category: Film Review
+films:
+  - Central Station
 main_review: true
 image: /cinema/assets/uploads/AAAABWs6-ndJD9FgFDG14_B0uygxkpvxz4NPO05-WPiMM1fL_P4oUOVYzY9Aj5BsiDOjqDh0KR7MDtXukqHVnBxFnD_3fkrajTbAhguZ.jpg
 description: >-
@@ -10,7 +12,6 @@ description: >-
   vulnerability of children from disadvantaged backgrounds. Instead, it
   undermines all of this in its final five minutes by abruptly embracing a
   deeply troubling “blood is thicker than water” narrative.
-films: []
 ---
 If we take the first 95% of *Central Station*, it's a good, very well-acted sensitive road-trip movie with a classic "the real journey was the friends we made along the way" premise, despite its dramatic and often heartbreaking story beats, such as Josué becoming a homeless orphan.
 
