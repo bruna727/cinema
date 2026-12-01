@@ -52,7 +52,7 @@ While I do find the broader Hollywood pattern of aging male stars repeatedly bei
 
 Most of the romance actually consists of Jim attempting to win Erica over through a series of comically presented schemes, including following Hugh around, finding ways to get closer to her, and trying to make her jealous.
 
-What makes these situations work comedically is that, for the most part, they aren't nearly as disturbing as they might sound when described out of context. For instance, when Jim investigates Hugh's profession and starts reading his books, it's really not that different from what people do nowadays when they're interested in someone, except we have LinkedIn and social media instead.
+What makes these situations work comedically is that, for the most part, they aren't nearly as disturbing as they might sound when described out of context. For instance, when Jim investigates Hugh's profession and starts reading his books, it's really not that different from what people do nowadays when they're interested in someone, except we have LinkedIn and Instagram instead.
 
 And the comedy genuinely works. Clark Gable delivers a surprisingly good comedic performance, and the film succeeds at making these situations entertaining.
 
